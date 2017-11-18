@@ -1,11 +1,11 @@
-1. users
+# users
 
 
 | column name | data type | details |
 | :------------ |:--------------|:------|
 | id | integer | not null, primary key |
 | username | string | not null |
-| displayname | string | |
+| display_name | string | |
 | img_url | string | not null, default: "default_avatar.svg"|
 | password_digest | string | not null |
 | session_token | string | not null |
