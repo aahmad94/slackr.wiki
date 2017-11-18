@@ -7,8 +7,8 @@
 6. Direct message
 7. Teams or multi-person DM
 ---
-8. Display users' online status
-9. Bonus: message threads (reply to message in a channel)
-10. Bonus: search messages
-11. Bonus: notifications 
-12. Bonus: Giphy API implementation 
+8. Bonus: Search Messages
+9. Bonus: Notifications 
+10. Bonus: Display Users' Online Status
+11. Bonus: Message Threads
+12. Bonus: Giphy 
