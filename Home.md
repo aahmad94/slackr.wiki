@@ -4,7 +4,7 @@ Welcome to the wookieespeak wiki!
 
 [Wookieespeak Heroku](https://www.youtube.com/watch?v=dQw4w9WgXcQ) 
 
-* MVP List
++ [MVP list](mvp-list)
   * Models
     1. user
     2. channel
