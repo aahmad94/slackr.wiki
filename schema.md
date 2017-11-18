@@ -1,7 +1,7 @@
 1. users
 
 
-Markdown | Less | Pretty
+column name | data type | details
 --- | --- | ---
 *Still* | `renders` | **nicely**
 1 | 2 | 3
