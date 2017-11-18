@@ -1,10 +1,16 @@
 1. users
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+
+| column name | data type | details |
+| :------------ |:--------------|:------|
+| id | integer | not null, primary key |
+| username | string | not null |
+| displayname | string | |
+| img_url | string | not null, default: "default_avatar.svg"|
+| password_digest | string | not null |
+| session_token | string | not null |
+| created_at | datetime | not null |
+| udpated_at | datetime | not null |
 
 2. rooms
 2. channels
