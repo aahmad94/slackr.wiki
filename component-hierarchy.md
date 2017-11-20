@@ -28,6 +28,7 @@
     * ```SessionForm``` + ```SessionFormContainer```
         * state: ```session```
         * route: ```/signup```
+## Feed
 *components 
     * ```SideBar``` + ```SideBarContainer```
     * ```Channels``` + ```ChannelsContainer```
