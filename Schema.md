@@ -38,7 +38,7 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-## add_index :channel_subscriptions, [:user_id, channel_id], unique: true
+* add_index :channel_subscriptions, [:user_id, channel_id], unique: true
 
 ## rooms
 
