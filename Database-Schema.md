@@ -3,13 +3,18 @@
 | column name | data type | details |
 | :------------ |:--------------|:------|
 | id | integer | not null, primary key |
-| username | string | not null |
+| email | string | not null, indexed, unique |
 | display_name | string | |
 | img_url | string | not null |
 | password_digest | string | not null |
-| session_token | string | not null |
+| session_token | string | not null, indexed, unique |
 | created_at | datetime | not null |
 | udpated_at | datetime | not null |
+
+* has many :messages, as: :interface
+* has_many :channels through: :channel_subscriptions
+* has_many :rooms through: :room_subscriptions
+
 
 2. channels
 
@@ -20,15 +25,20 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
+* has_many :subscribers through: :channel_subscriptions
+* has_many :messages, as: :interface
+
 3. channel_subscriptions 
 
-| column name | data type | details |
+| column name | data type | details
 |:------------ |:--------------|:------|
 | id | integer | not null, primary key|
-| user_id | integer | not null |
-| channel_id | integer | not null |
+| user_id | integer | not null, indexed, foreign_key |
+| channel_id | integer | not null, indexed, foreign_key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+
+* add_index :channel_subscriptions, [:user_id, channel_id], unique: true
 
 4. rooms
 
@@ -39,23 +49,29 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
+* has_many :subscribers through: :room_subscriptions
+* has_many :messages, as: :interface
+
 5. room_subscriptions 
 
 | column name | data type | details |
 |:------------ |:--------------|:------|
 | id | integer | not null, primary key|
-| user_id | integer | not null |
-| room_id | integer | not null |
+| user_id | integer | not null, indexed, foreign_key |
+| room_id | integer | not null, indexed, foreign_key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+
+* add_index :room_subscriptions, [:user_id, room_id], unique: true
 
 6. messages
 
 | column name | data type | details |
 |:------------ |:--------------|:------|
 | id | integer | not null, primary key|
-| user_id | integer | not null |
 | body | string | not null |
-| channel_id | integer | not null |
+| interface | reference | polymorphic, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+
+* belongs_to :interface, polymorphic: true
