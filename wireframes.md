@@ -1,6 +1,6 @@
-![home](https://github.com/aahmad94/wookiee/blob/master/docs/wookiee_wf_home.svg)!
-![login](https://github.com/aahmad94/wookiee/blob/master/docs/wookiee_wf_login.svg)
-[signup](https://github.com/aahmad94/wookiee/blob/master/docs/wookiee_wf_signup.svg)
-![feed](https://github.com/aahmad94/wookiee/blob/master/docs/wookiee_wf_feed.svg)
-![channel search](https://github.com/aahmad94/wookiee/blob/master/docs/wookiee_wf_channelsearch.svg)
-![direct message search](https://github.com/aahmad94/wookiee/blob/master/docs/wookiee_wf_dmsearch.svg)
+[home](https://github.com/aahmad94/wookiee/blob/master/docs/wookiee_wf_home.png)!
+[login](https://github.com/aahmad94/wookiee/blob/master/docs/wookiee_wf_login.png)
+[signup](https://github.com/aahmad94/wookiee/blob/master/docs/wookiee_wf_signup.png)
+[feed](https://github.com/aahmad94/wookiee/blob/master/docs/wookiee_wf_feed.png)
+[channel search](https://github.com/aahmad94/wookiee/blob/master/docs/wookiee_wf_channelsearch.png)
+[direct message search](https://github.com/aahmad94/wookiee/blob/master/docs/wookiee_wf_dmsearch.png)
