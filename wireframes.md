@@ -7,7 +7,7 @@
 ## Login
 ![login](https://github.com/aahmad94/wookiee/blob/master/docs/wf_png/wookiee_wf_login.png)
 
-## Feed
+## Message Feed
 ![feed](https://github.com/aahmad94/wookiee/blob/master/docs/wf_png/wookiee_wf_feed.png)
 
 ## Channel Search
