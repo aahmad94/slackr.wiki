@@ -1,4 +1,4 @@
-1. users
+## users
 
 | column name | data type | details |
 | :------------ |:--------------|:------|
@@ -16,7 +16,7 @@
 * has_many :rooms through: :room_subscriptions
 
 
-2. channels
+## channels
 
 | column name | data type | details |
 |:------------ |:--------------|:------|
@@ -28,7 +28,7 @@
 * has_many :subscribers through: :channel_subscriptions
 * has_many :messages, as: :interface
 
-3. channel_subscriptions 
+## channel_subscriptions 
 
 | column name | data type | details
 |:------------ |:--------------|:------|
@@ -38,9 +38,9 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* add_index :channel_subscriptions, [:user_id, channel_id], unique: true
+## add_index :channel_subscriptions, [:user_id, channel_id], unique: true
 
-4. rooms
+## rooms
 
 | column name | data type | details |
 | :------------ |:--------------|:------|
@@ -52,7 +52,7 @@
 * has_many :subscribers through: :room_subscriptions
 * has_many :messages, as: :interface
 
-5. room_subscriptions 
+## room_subscriptions 
 
 | column name | data type | details |
 |:------------ |:--------------|:------|
@@ -64,7 +64,7 @@
 
 * add_index :room_subscriptions, [:user_id, room_id], unique: true
 
-6. messages
+## messages
 
 | column name | data type | details |
 |:------------ |:--------------|:------|
