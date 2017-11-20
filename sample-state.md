@@ -1,3 +1,4 @@
+```javascript
 {
   session: {
     currentUser: {
@@ -116,3 +117,4 @@
     },
   }
 }
+```
