@@ -11,7 +11,7 @@
 | created_at | datetime | not null |
 | udpated_at | datetime | not null |
 
-* ```has many :messages, as: :interface```
+* ```has many :messages```
 * ```has_many :channels through: :channel_subscriptions```
 * ```has_many :rooms through: :room_subscriptions```
 
@@ -69,9 +69,11 @@
 | column name | data type | details |
 |:------------ |:--------------|:------|
 | id | integer | not null, primary key|
+| user_id | integer | not null |
 | body | string | not null |
 | interface | reference | polymorphic, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
+* ```belongs_to :user```
 * ```belongs_to :interface, polymorphic: true```
