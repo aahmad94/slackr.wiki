@@ -31,6 +31,7 @@
 | updated_at | datetime | not null |
 
 4. rooms
+
 | column name | data type | details |
 | :------------ |:--------------|:------|
 | id | integer | not null, primary key|
