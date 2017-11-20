@@ -4,9 +4,9 @@ Welcome to the wookieespeak wiki!
 
 [Wookiee Heroku](https://www.youtube.com/watch?v=dQw4w9WgXcQ) 
 
-+ [MVP List](mvp-list)
-+ [Schema](schema)
-+ [Routes](routes)
-+ [Sample State](sample-state)
-+ [Component Hierarchy](component-hierarchy)
-+ [Wireframes](wireframes)
++ [MVP list](mvp-list)
++ [schema](schema)
++ [routes](routes)
++ [sample State](sample-state)
++ [component Hierarchy](component-hierarchy)
++ [wireframes](wireframes)
