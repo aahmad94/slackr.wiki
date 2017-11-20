@@ -3,6 +3,7 @@
 
 ## Sign Up
 ![signup](https://github.com/aahmad94/wookiee/blob/master/docs/wf_png/wookiee_wf_signup.png)
+add optional display name
 
 ## Login
 ![login](https://github.com/aahmad94/wookiee/blob/master/docs/wf_png/wookiee_wf_login.png)
