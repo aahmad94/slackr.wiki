@@ -35,5 +35,5 @@
 * ```/``` - homepage 
 * ```/login``` - auth login form
 * ```/signup``` - auth sign up form
-* ```/feed/channels/:id``` - message feed, will render components for the sidebar, message feed, and message form
-* ```/feed/rooms/:id``` - message feed, will render components for the sidebar, message feed, and message form
+* ```/feed/channels/:id``` - message feed, will render components for the message feed and message form
+* ```/feed/rooms/:id``` - message feed, will render components for the message feed and message form
