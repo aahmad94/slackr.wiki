@@ -1,6 +1,7 @@
 ## HTML 
 
-* GET / StaticPagesController#root
+* ```GET /``` StaticPagesController#root
+
 
 ## Rails API Endpoints
 
