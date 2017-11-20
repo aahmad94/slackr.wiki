@@ -11,9 +11,9 @@
 | created_at | datetime | not null |
 | udpated_at | datetime | not null |
 
-* has many :messages, as: :interface
-* has_many :channels through: :channel_subscriptions
-* has_many :rooms through: :room_subscriptions
+* ```has many :messages, as: :interface```
+* ```has_many :channels through: :channel_subscriptions```
+* ```has_many :rooms through: :room_subscriptions```
 
 
 ## channels
@@ -25,8 +25,8 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* has_many :subscribers through: :channel_subscriptions
-* has_many :messages, as: :interface
+* ```has_many :subscribers through: :channel_subscriptions```
+* ```has_many :messages, as: :interface```
 
 ## channel_subscriptions 
 
@@ -38,7 +38,7 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* add_index :channel_subscriptions, [:user_id, channel_id], unique: true
+* ```add_index :channel_subscriptions, [:user_id, channel_id], unique: true```
 
 ## rooms
 
@@ -49,8 +49,8 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* has_many :subscribers through: :room_subscriptions
-* has_many :messages, as: :interface
+* ```has_many :subscribers through: :room_subscriptions```
+* ```has_many :messages, as: :interface```
 
 ## room_subscriptions 
 
@@ -62,7 +62,7 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* add_index :room_subscriptions, [:user_id, room_id], unique: true
+* ```add_index :room_subscriptions, [:user_id, room_id], unique: true```
 
 ## messages
 
@@ -74,4 +74,4 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* belongs_to :interface, polymorphic: true
+* ```belongs_to :interface, polymorphic: true```
