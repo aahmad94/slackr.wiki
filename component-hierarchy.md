@@ -9,10 +9,11 @@
         * Footer
         * Feed
             * SideBar
-                * Channels
-                * Rooms
-            * MainContent
-                * MessageFeed
+            * Channels
+                * MessagesFeed
+                * MessageForm
+           * Channels
+                * MessagesFeed
                 * MessageForm
 ## NavBar 
 * components 
@@ -23,11 +24,12 @@
 ## WelcomePage
 * components
     * ```UserForm``` + ```UserContainer```
-        * state: ```session```
+        * state: ```session```, ```errors.login```
         * route: ```/login```
     * ```SessionForm``` + ```SessionFormContainer```
-        * state: ```session```
+        * state: ```session```, ```session.login```
         * route: ```/signup```
+
 ## Feed
 * components 
     * ```SideBar``` + ```SideBarContainer```
