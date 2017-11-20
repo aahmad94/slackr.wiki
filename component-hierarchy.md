@@ -12,7 +12,7 @@
             * Channels
                 * MessagesFeed
                 * MessageForm
-           * Channels
+            * rooms
                 * MessagesFeed
                 * MessageForm
 ## NavBar 
