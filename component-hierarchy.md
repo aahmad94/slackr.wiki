@@ -29,7 +29,7 @@
         * state: ```session```
         * route: ```/signup```
 ## Feed
-*components 
+* components 
     * ```SideBar``` + ```SideBarContainer```
     * ```Channels``` + ```ChannelsContainer```
         * ```MessageFeed``` + ```MessageFeedContainer```        
