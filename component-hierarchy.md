@@ -29,14 +29,13 @@
         * state: ```session```
         * route: ```/signup```
 ## Feed
-    * ```SideBar``` + ```SideBarContainer```
-    * ```Channels``` + ```ChannelsContainer```
-        * ```MessageFeed``` + ```MessageFeedContainer```        
-        * ```MessageForm``` + ```MessageFormContainer```
-        * ```MessageForm``` + ```MessageFormContainer```
-            * route: ```/feed/channels/:id```
-    * ```Rooms``` + ```RoomsContainer```
-        * ```MessageFeed``` + ```MessageFeedContainer```        
-        * ```MessageForm``` + ```MessageFormContainer```
-            * route: ```/feed/rooms/:id```
-                 
+* ```SideBar``` + ```SideBarContainer```
+* ```Channels``` + ```ChannelsContainer```
+    * ```MessageFeed``` + ```MessageFeedContainer```        
+    * ```MessageForm``` + ```MessageFormContainer```
+    * ```MessageForm``` + ```MessageFormContainer```
+        * route: ```/feed/channels/:id```
+* ```Rooms``` + ```RoomsContainer```
+    * ```MessageFeed``` + ```MessageFeedContainer```        
+    * ```MessageForm``` + ```MessageFormContainer```
+        * route: ```/feed/rooms/:id```
