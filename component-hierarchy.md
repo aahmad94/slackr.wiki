@@ -1,3 +1,42 @@
 ** Functional Component Hierarchy
 * Root 
     * App
+        * NavBar
+            * CurrentUser
+        * WelcomePage
+            * UserForm
+            * SessionForm
+        * Footer
+        * Feed
+            * SideBar
+                * Channels
+                * Rooms
+            * MainContent
+                * MessageFeed
+                * MessageForm
+** NavBar 
+* components 
+    * ```SessionButtons``` + ```SessionButtonsContainer```
+        * state: ```session```
+    * ```CurrentUser``` + ```CurrentUser```
+        * state: ```session.currentUser```
+** WelcomePage
+* components
+    * ```UserForm``` + ```UserContainer```
+        * state: ```session```
+        * route: ```/login```
+    * ```SessionForm``` + ```SessionFormContainer```
+        * state: ```session```
+        * route: ```/signup```
+** Feed
+    * ```SideBar``` + ```SideBarContainer```
+    * ```Channels``` + ```ChannelsContainer```
+        * ```MessageFeed``` + ```MessageFeedContainer```        
+        * ```MessageForm``` + ```MessageFormContainer```
+        * ```MessageForm``` + ```MessageFormContainer```
+            * route: ```/feed/channels/:id```
+    * ```Rooms``` + ```RoomsContainer```
+        * ```MessageFeed``` + ```MessageFeedContainer```        
+        * ```MessageForm``` + ```MessageFormContainer```
+            * route: ```/feed/rooms/:id```
+                 
