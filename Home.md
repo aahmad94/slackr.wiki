@@ -7,6 +7,6 @@ Welcome to the wookieespeak wiki!
 + [MVP list](mvp-list)
 + [schema](schema)
 + [routes](routes)
-+ [sample State](sample-state)
++ [sample state](sample-state)
 + [component Hierarchy](component-hierarchy)
 + [wireframes](wireframes)
