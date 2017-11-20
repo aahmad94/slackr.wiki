@@ -1,4 +1,4 @@
-**Functional Component Hierarchy
+## Functional Component Hierarchy
 * Root 
     * App
         * NavBar
@@ -14,13 +14,13 @@
             * MainContent
                 * MessageFeed
                 * MessageForm
-** NavBar 
+## NavBar 
 * components 
     * ```SessionButtons``` + ```SessionButtonsContainer```
         * state: ```session```
     * ```CurrentUser``` + ```CurrentUser```
         * state: ```session.currentUser```
-** WelcomePage
+## WelcomePage
 * components
     * ```UserForm``` + ```UserContainer```
         * state: ```session```
@@ -28,7 +28,7 @@
     * ```SessionForm``` + ```SessionFormContainer```
         * state: ```session```
         * route: ```/signup```
-** Feed
+## Feed
     * ```SideBar``` + ```SideBarContainer```
     * ```Channels``` + ```ChannelsContainer```
         * ```MessageFeed``` + ```MessageFeedContainer```        
