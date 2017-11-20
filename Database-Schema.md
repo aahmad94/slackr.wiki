@@ -13,6 +13,15 @@
 | udpated_at | datetime | not null |
 
 2. rooms
+
+| column name | data type | details |
+| :------------ |:--------------|:------|
+| id | integer | not null, primary key|
+| user_id | integer | not null |
+| room_id | integer | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
 2. channels
 3. subscriptions 
 4. messages
