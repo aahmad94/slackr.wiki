@@ -2,9 +2,9 @@
 {
   session: {
     currentUser: {
-      id: 4,
+      id: 1,
       email: "wookiewok@gmail.com",
-      displayName: "Adeel"
+      displayName: "chewie"
       img_url: 'default_avatar.svg'
     }
   }
