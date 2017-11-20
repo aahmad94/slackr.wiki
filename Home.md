@@ -8,5 +8,5 @@ Welcome to the wookieespeak wiki!
 + [schema](schema)
 + [routes](routes)
 + [sample state](sample-state)
-+ [component Hierarchy](component-hierarchy)
++ [component hierarchy](component-hierarchy)
 + [wireframes](wireframes)
