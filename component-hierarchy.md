@@ -1,26 +1,34 @@
 ## Functional Component Hierarchy
 * Root 
     * App
-        * NavBar
-            * CurrentUser
-        * WelcomePage
+        * MainPage
+            * HomeNavBar
             * UserForm
             * SessionForm
-        * Footer
-        * Feed
+            * Footer
+        * ChatPage
+            * ChatPageNavBar
             * SideBar
-            * Channels
-                * MessagesFeed
-                * MessageForm
-            * rooms
-                * MessagesFeed
-                * MessageForm
-## NavBar 
+                * Channels
+                * DirectMessages
+            * MessagesFeed
+                * MessageFeedItem 
+            * MessageForm
+
+## HomeNavBar 
 * components 
     * ```SessionButtons``` + ```SessionButtonsContainer```
         * state: ```session```
     * ```CurrentUser``` + ```CurrentUser```
         * state: ```session.currentUser```
+
+## ChatNaveBar 
+* components 
+    * ```SessionButtons``` + ```SessionButtonsContainer```
+        * state: ```session```
+    * ```CurrentUser``` + ```CurrentUser```
+        * state: ```session.currentUser```
+
 ## WelcomePage
 * components
     * ```UserForm``` + ```UserContainer```
