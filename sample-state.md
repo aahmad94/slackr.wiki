@@ -45,7 +45,7 @@
       2: {
         id: 2,
         name: "app academy",
-        member_ids: [],
+        member_ids: [1, 2, 3, 4],
         message_ids: []
       }
       3: {
@@ -55,7 +55,7 @@
         message_ids: [3, 4]
       }
     }
-    rooms: {
+    directmessages: {
       1: {
         id: 1,
         name: "rick and morty",
