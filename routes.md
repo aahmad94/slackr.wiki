@@ -31,9 +31,17 @@
 * ```DELETE /api/rooms/:id``` delete a room and update json for rooms index
 
 ## Front End
+* auth pages
+    * ```/``` - HomeNavBar, DemoLogin, Footer
+    * ```/signup``` - CreateUser 
+    * ```/login``` - SessionForm
+*chat pages
+    * ```/chat``` - displays components: ChatPageNavBar, SideBar, MessagesFeed, MessageForm, 
+ 
+    * ```/channels/new``` - create a new channel
+    * ```/directmessages/new``` - create a new direct messaging chat room with multiple users 
 
-* ```/``` - homepage 
-* ```/login``` - auth login form
-* ```/signup``` - auth sign up form
-* ```/feed/channels/:id``` - message feed, will render components for the message feed and message form
-* ```/feed/rooms/:id``` - message feed, will render components for the message feed and message form
+    * ```/chat/channels/:id``` - renders channel's MessageFeed, note: all channels belong to all users
+    * ```/chat/directmessages/:id``` - renders direct message chatroom's MessageFeed 
+
+    * ```/chirps/:messages/new``` - create a new message 
