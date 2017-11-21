@@ -35,7 +35,7 @@
     * ```/``` - HomeNavBar, DemoLogin, Footer
     * ```/signup``` - CreateUser 
     * ```/login``` - SessionForm
-*chat pages
+* chat pages
     * ```/chat``` - displays components: ChatPageNavBar, SideBar, MessagesFeed, MessageForm, 
  
     * ```/channels/new``` - create a new channel
