@@ -13,7 +13,7 @@
 
 * ```has many :messages```
 * ```has_many :channels through: :channel_subscriptions```
-* ```has_many :directmessages through: :directmessages_subscriptions```
+* ```has_many :directmessages through: :directmessages_subscription```
 
 
 ## channels
@@ -62,7 +62,7 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* ```add_index :room_subscriptions, [:user_id, room_id], unique: true```
+* ```add_index :directmessages_subscriptions, [:user_id, directmessages_id], unique: true```
 
 ## messages
 
