@@ -2,10 +2,7 @@
 {
   session: {
     currentUser: {
-      id: 1,
-      email: "wookiewok@gmail.com",
-      displayName: "chewie"
-      img_url: 'default_avatar.svg'
+      id: 1
     }
   }
   entities: {
