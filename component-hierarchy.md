@@ -14,7 +14,7 @@
                 * MessageFeedItem 
             * MessageForm
 
-## auth
+## Auth
 * AuthFormContainer + AuthForm
     * Route: /#/login and /#/signup
     * State: errors.login
@@ -34,21 +34,15 @@
 
 ## WelcomePage
 * components
-    * ```UserForm``` + ```UserContainer```
+    * ```AuthForm``` + ```AuthFormContainer```
         * state: ```session```, ```errors.login```
-        * route: ```/login```
-    * ```SessionForm``` + ```SessionFormContainer```
-        * state: ```session```, ```session.login```
-        * route: ```/signup```
+        * route: ```/login```, ```/signup```
 
 ## Feed
 * components 
     * ```SideBar``` + ```SideBarContainer```
     * ```Channels``` + ```ChannelsContainer```
-        * ```MessageFeed``` + ```MessageFeedContainer```        
-        * ```MessageForm``` + ```MessageFormContainer```
-        * ```MessageForm``` + ```MessageFormContainer```
-            * route: ```/feed/channels/:id```
+        * route: ```/feed/channels/:id```
     * ```Rooms``` + ```RoomsContainer```
         * ```MessageFeed``` + ```MessageFeedContainer```        
         * ```MessageForm``` + ```MessageFormContainer```
