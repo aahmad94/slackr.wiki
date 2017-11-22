@@ -41,7 +41,7 @@
     * ```/channels/new``` - create a new channel
     * ```/directmessages/new``` - create a new direct messaging chat room with multiple users 
 
-    * ```/chat/channels/:id``` - renders channel's MessageFeed, note: all channels belong to all users
-    * ```/chat/directmessages/:id``` - renders direct message chatroom's MessageFeed 
+    * ```/channels/:id``` - renders channel's MessageFeed, note: all channels belong to all users
+    * ```/directmessages/:id``` - renders direct message chatroom's MessageFeed 
 
     * ```/chirps/:messages/new``` - create a new message 
