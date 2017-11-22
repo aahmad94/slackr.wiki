@@ -112,7 +112,6 @@
     },
     errors: {
       signup: ["Email can't be blank"],
-      login: ["Email can't be blank"],
       login: ["Invalid username/password combination"],
     },
   }
