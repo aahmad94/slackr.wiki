@@ -6,11 +6,10 @@
 
 ### users
 
-* ```GET /api/users``` - returns the user information for subscribers belonging to a channel or room and the direct message  user search feature
-* ```GET /api/users/:id``` - returns the information for a specified user from json user show page
+* ```GET /api/user/:id``` - returns json show view with the user information for subscriptions to channels or chatrooms and the direct message  user search feature
 * ```POST /api/users``` - sign up; on success login 
 
-### session
+### auth
 
 * ```POST /api/session``` - login user
 * ```DELETE /api/session``` - log out user
@@ -27,14 +26,13 @@
 * ```GET /api/rooms``` fetch json corresponding to rooms index 
 * ```GET /api/rooms/:id``` fetch json corresponding to room show page; includes all messages
 * ```POST /api/rooms``` create a new room and update json for rooms index 
-* ```PATCH /api/rooms/:id``` add user to room and update json for rooms index 
 * ```DELETE /api/rooms/:id``` delete a room and update json for rooms index
 
 ## Front End
 * auth pages
     * ```/``` - HomeNavBar, DemoLogin, Footer
-    * ```/signup``` - CreateUser 
-    * ```/login``` - SessionForm
+    * ```/signup``` - create user and sign in (auth component) 
+    * ```/login``` - sign user in (auth component)
 * chat pages
     * ```/chat``` - displays components: ChatPageNavBar, SideBar, MessagesFeed, MessageForm, 
  
