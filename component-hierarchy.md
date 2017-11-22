@@ -3,8 +3,7 @@
     * App
         * MainPage
             * HomeNavBar
-            * UserForm
-            * SessionForm
+            * AuthForm
             * Footer
         * ChatPage
             * ChatPageNavBar
@@ -15,19 +14,23 @@
                 * MessageFeedItem 
             * MessageForm
 
+## auth
+* AuthFormContainer + AuthForm
+    * Route: /#/login and /#/signup
+    * State: errors.login
+
 ## HomeNavBar 
 * components 
     * ```SessionButtons``` + ```SessionButtonsContainer```
         * state: ```session```
-    * ```CurrentUser``` + ```CurrentUser```
-        * state: ```session.currentUser```
 
-## ChatNaveBar 
+## ChatNavBar 
 * components 
     * ```SessionButtons``` + ```SessionButtonsContainer```
         * state: ```session```
-    * ```CurrentUser``` + ```CurrentUser```
+    * ```channels``` + ```directmessages```
         * state: ```session.currentUser```
+    * state: directmessages, channels
 
 ## WelcomePage
 * components
