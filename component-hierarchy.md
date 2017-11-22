@@ -31,9 +31,3 @@
     * ```channels``` + ```directmessages```
         * state: ```session.currentUser```
     * state: directmessages, channels
-
-## WelcomePage
-* components
-    * ```AuthForm``` + ```AuthFormContainer```
-        * state: ```session```, ```errors.login```
-        * route: ```/login```, ```/signup```
