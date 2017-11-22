@@ -37,13 +37,3 @@
     * ```AuthForm``` + ```AuthFormContainer```
         * state: ```session```, ```errors.login```
         * route: ```/login```, ```/signup```
-
-## Feed
-* components 
-    * ```SideBar``` + ```SideBarContainer```
-    * ```Channels``` + ```ChannelsContainer```
-        * route: ```/feed/channels/:id```
-    * ```Rooms``` + ```RoomsContainer```
-        * ```MessageFeed``` + ```MessageFeedContainer```        
-        * ```MessageForm``` + ```MessageFormContainer```
-            * route: ```/feed/rooms/:id```
