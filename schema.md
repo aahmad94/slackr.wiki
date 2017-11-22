@@ -13,7 +13,7 @@
 
 * ```has many :messages```
 * ```has_many :channels through: :channel_subscriptions```
-* ```has_many :rooms through: :room_subscriptions```
+* ```has_many :directmessages through: :directmessages_subscriptions```
 
 
 ## channels
@@ -21,7 +21,7 @@
 | column name | data type | details |
 |:------------ |:--------------|:------|
 | id | integer | not null, primary key|
-| name | string | not null, unique |
+| name | string | not null, indexed, unique |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -44,21 +44,21 @@
 
 | column name | data type | details |
 | :------------ |:--------------|:------|
-| id | integer | not null, primary key|
+| id | integer | not null, indexed, primary key|
 | name | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* ```has_many :subscribers through: :room_subscriptions```
+* ```has_many :subscribers through: :directmessages_subscriptions```
 * ```has_many :messages, as: :interface```
 
-## room_subscriptions 
+## directmessages_subscriptions 
 
 | column name | data type | details |
 |:------------ |:--------------|:------|
 | id | integer | not null, primary key|
 | user_id | integer | not null, indexed, foreign_key |
-| room_id | integer | not null, indexed, foreign_key |
+| directmessage_id | integer | not null, indexed, foreign_key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
