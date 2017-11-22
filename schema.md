@@ -40,7 +40,7 @@
 
 * ```add_index :channel_subscriptions, [:user_id, channel_id], unique: true```
 
-## rooms
+## directmessages
 
 | column name | data type | details |
 | :------------ |:--------------|:------|
