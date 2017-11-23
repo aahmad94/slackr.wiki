@@ -1,8 +1,8 @@
-Welcome to the [wookiee](https://wookiee.herokuapp.com/#/signup) wiki!
+Welcome to the wiki!
 
-# Wookiee Proposal 
+# Slack-clone Proposal: wookiee 
 
-[Wookiee Heroku](https://www.youtube.com/watch?v=dQw4w9WgXcQ) 
+[wookiee Heroku](https://wookiee.herokuapp.com/#/signupQ) 
 
 + [MVP list](mvp-list)
 + [schema](schema)
