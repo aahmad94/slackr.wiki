@@ -1,4 +1,4 @@
-Welcome to the wookieespeak wiki!
+Welcome to the [wookiee](https://wookiee.herokuapp.com/#/signup) wiki!
 
 # Wookiee Proposal 
 
