@@ -2,7 +2,7 @@
 
 | column name | data type | details |
 | :------------ |:--------------|:------|
-| id | integer | not null, primary key |
+| id | integer | not null, indexed, primary key |
 | email | string | not null, indexed, unique |
 | display_name | string | not null, indexed, unique |
 | img_url | string | not null |
